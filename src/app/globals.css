@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --background: #FAFAF9;
+  --surface: #FFFFFF;
+  --surface-elevated: #F0F0EF;
+  --foreground: #0F0F10;
+  --muted: #52525B;
+  --border: #E4E4E7;
+  --primary: #C41118;
+  --primary-hover: #A50E14;
+  --primary-muted: #FBE4E5;
+  --gold: #9C7A1A;
+}
+.dark {
+  --background: #0A0A0B;
+  --surface: #151517;
+  --surface-elevated: #1F1F22;
+  --foreground: #F5F5F4;
+  --muted: #A1A1AA;
+  --border: #2A2A2E;
+  --primary: #E31B23;
+  --primary-hover: #FF2A32;
+  --primary-muted: #3D0F11;
+  --gold: #C9A227;
+}
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-muted: var(--primary-muted);
+  --color-gold: var(--gold);
+  --font-display: var(--font-anton);
+  --font-body: var(--font-plus-jakarta);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plus-jakarta), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+::selection { background: var(--primary); color: white; }
